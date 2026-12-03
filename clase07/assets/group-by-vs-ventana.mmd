@@ -1,0 +1,7 @@
+flowchart LR
+    subgraph groupby ["GROUP BY categoria"]
+        G["5 filas<br/>se pierde el producto"]
+    end
+    subgraph ventana ["SUM OVER PARTITION BY"]
+        W["500 filas<br/>cada producto conserva su total de categoría"]
+    end

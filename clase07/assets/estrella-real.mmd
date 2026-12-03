@@ -1,0 +1,11 @@
+%% Esquema estrella real de curso.*. Claves usadas en los JOIN.
+flowchart LR
+    V["curso.ventas<br/>hecho: 1 fila = 1 transacción<br/>cantidad, importe_neto, margen"]
+    P["curso.productos<br/>id_producto<br/>categoria, nombre"]
+    C["curso.clientes<br/>id_cliente<br/>segmento, region"]
+    T["curso.tiendas<br/>id_tienda<br/>nombre, region, ciudad"]
+    F["curso.fechas<br/>id_fecha<br/>fecha, mes, anio"]
+    V --- P
+    V --- C
+    V --- T
+    V --- F

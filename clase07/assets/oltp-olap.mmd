@@ -1,0 +1,8 @@
+flowchart LR
+    subgraph oltp ["OLTP, caja"]
+        A["una venta a la vez<br/>muchas escrituras"]
+    end
+    subgraph olap ["OLAP, este curso"]
+        B["50 000 ventas<br/>solo lectura y resúmenes"]
+    end
+    oltp --> olap

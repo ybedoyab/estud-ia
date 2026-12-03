@@ -1,0 +1,4 @@
+%% Tres filas, no tres meses civiles si la serie tuviera huecos.
+flowchart LR
+    M1["mes -2<br/>PRECEDING 2"] --> M2["mes -1<br/>PRECEDING 1"] --> M3["mes actual<br/>CURRENT ROW"]
+    M3 --> Media["AVG de esas tres filas"]

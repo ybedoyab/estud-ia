@@ -1,0 +1,6 @@
+flowchart TD
+    H["curso.ventas + curso.tiendas"] --> A["CTE ventas_tienda<br/>una fila por tienda"]
+    A --> B["CTE promedio_region<br/>un promedio por región"]
+    A --> C[SELECT final]
+    B --> C
+    C --> R["22 tiendas sobre su promedio"]

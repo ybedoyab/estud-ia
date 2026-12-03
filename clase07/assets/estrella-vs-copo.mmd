@@ -1,0 +1,9 @@
+%% Ilustrativo. El almacén real no separa categoría ni región en otra tabla.
+flowchart TB
+    subgraph estrella ["Estrella, la que sí tenemos"]
+        V1[ventas] --- P1["productos<br/>incluye categoria"]
+    end
+    subgraph copo ["Copo de nieve, no desplegado"]
+        V2[ventas] --- P2[productos]
+        P2 --- CAT[categorias]
+    end
